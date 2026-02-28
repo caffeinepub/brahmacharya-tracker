@@ -1,0 +1,24 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-aiguruchat-frontend-component-and-its-associated-hook-usespiritualguidance-in-usequeries-ts-to-support-multi-turn-conversation-maintain-a-local-message-history-array-of-role-content-objects-in-component-state-on-each-user-message-submission-send-the-full-conversation-history-to-the-backend-chat-method-render-the-returned-ai-response-as-a-new-guru-message-bubble-the-conversation-should-feel-like-a-real-back-and-forth-dialogue-not-a-one-shot-q-a",
+      "featureTitle": "Update the AIGuruChat frontend component and its associated hook (useSpiritualGuidance in useQueries.ts) to support multi-turn conversation. Maintain a local message history (array of {role, content} objects) in component state. On each user message submission, send the full conversation history to the backend chat method. Render the returned AI response as a new guru message bubble. The conversation should feel like a real back-and-forth dialogue, not a one-shot Q&A.",
+      "files": [
+        "frontend/src/components/AIGuruChat.tsx",
+        "frontend/src/hooks/useQueries.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

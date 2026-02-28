@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-when-the-reset-button-is-clicked-show-a-dialog-that-first-asks-the-user-to-enter-a-reason-for-their-relapse-free-text-input-after-submission-display-a-motivational-message-or-guidance-tailored-to-the-entered-reason-to-encourage-the-user-to-continue-their-journey",
+      "title": "When the Reset button is clicked, show a dialog that first asks the user to enter a reason for their relapse (free-text input). After submission, display a motivational message or guidance tailored to the entered reason to encourage the user to continue their journey.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-feeling-urge-button-visible-on-the-dashboard-when-clicked-it-opens-a-dialog-that-asks-the-user-to-describe-their-current-trigger-free-text-input-after-submission-display-a-tailored-coping-strategy-or-solution-to-help-the-user-overcome-the-urge",
+      "title": "Add a 'Feeling Urge' button visible on the Dashboard. When clicked, it opens a dialog that asks the user to describe their current trigger (free-text input). After submission, display a tailored coping strategy or solution to help the user overcome the urge.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-aiguruchat-frontend-component-and-its-associated-hook-usespiritualguidance-in-usequeries-ts-to-support-multi-turn-conversation-maintain-a-local-message-history-array-of-role-content-objects-in-component-state-on-each-user-message-submission-send-the-full-conversation-history-to-the-backend-chat-method-render-the-returned-ai-response-as-a-new-guru-message-bubble-the-conversation-should-feel-like-a-real-back-and-forth-dialogue-not-a-one-shot-q-a",
+      "title": "Update the AIGuruChat frontend component and its associated hook (useSpiritualGuidance in useQueries.ts) to support multi-turn conversation. Maintain a local message history (array of {role, content} objects) in component state. On each user message submission, send the full conversation history to the backend chat method. Render the returned AI response as a new guru message bubble. The conversation should feel like a real back-and-forth dialogue, not a one-shot Q&A.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Expand the mantras collection in the backend from 5 items to at least 25 items, adding diverse sacred mantras with Sanskrit text, transliteration, meaning, benefits, and category.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Expand the motivational quotes collection in the backend from 5 items to at least 25 items, adding diverse spiritually-themed quotes relevant to brahmacharya practice.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "When the reset button is clicked, prompt the user to enter a reason for relapse and display motivational content in response.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add a 'Feeling Urge' button that asks the user for their current trigger and provides a tailored solution/coping strategy in response.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add backend support for generating motivational relapse responses and urge-coping strategies. Expose two query/update methods: one that accepts a relapse reason string and returns a motivational message, and one that accepts a trigger description and returns a coping strategy. Use the existing spiritual guidance data and static content arrays to provide relevant responses.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Replace the static AI Guru responses with a real conversational AI so users can have an ongoing, interactive dialogue with the AI Guru feature.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Implement a real conversational AI backend for the AI Guru chat feature. Add a stateful chat method to the Motoko actor that accepts a conversation history (array of role+message pairs) and the user's latest message, and returns a contextually relevant AI-generated response. The AI should maintain conversational context across multiple turns within a session, producing responses appropriate to the spiritual/brahmacharya domain.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Brahmacharya Tracker",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

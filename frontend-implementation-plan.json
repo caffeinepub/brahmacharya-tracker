@@ -1,0 +1,29 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace static AI Guru with real conversational AI chat",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "summary": "Update AIGuruChat component and useSpiritualGuidance hook to support multi-turn conversation with message history",
+      "acceptanceCriteria": [
+        "User can send multiple messages in sequence and receive distinct, contextually aware replies each time",
+        "The chat history is displayed in a scrollable thread showing alternating user and guru bubbles",
+        "The hook sends the accumulated conversation history with each new message to the backend",
+        "Sending a new message does not reset or lose previous messages in the UI"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Modify the useSpiritualGuidance hook to accept and send a conversation history array (array of {role: string, content: string} objects) along with the new user message to the backend getSpiritualGuidance method. Update the mutation to pass the full conversation context so the backend can generate contextually aware responses. Ensure the hook returns the AI response in a format that the AIGuruChat component can append to its local message history."
+        },
+        {
+          "path": "frontend/src/components/AIGuruChat.tsx",
+          "operation": "modify",
+          "description": "Refactor the AIGuruChat component to maintain a local conversation history state as an array of message objects with role ('user' or 'guru') and content fields. When the user submits a message, append it to the history as a user message, then call the updated useSpiritualGuidance hook with the full conversation history. When the AI response is returned, append it to the history as a guru message. Render the entire conversation history as a scrollable thread with alternating user and guru message bubbles. Ensure the UI does not reset or lose messages when new messages are sent, creating a continuous back-and-forth dialogue experience."
+        }
+      ]
+    }
+  ]
+}

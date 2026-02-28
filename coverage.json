@@ -1,0 +1,49 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-28T07:41:40.209Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-6",
+        "summary": "Implement a real conversational AI backend for the AI Guru chat feature. Add a stateful chat method to the Motoko actor that accepts a conversation history (array of role+message pairs) and the user's latest message, and returns a contextually relevant AI-generated response. The AI should maintain conversational context across multiple turns within a session, producing responses appropriate to the spiritual/brahmacharya domain.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Update the AIGuruChat frontend component and its associated hook (useSpiritualGuidance in useQueries.ts) to support multi-turn conversation. Maintain a local message history (array of {role, content} objects) in component state. On each user message submission, send the full conversation history to the backend chat method. Render the returned AI response as a new guru message bubble. The conversation should feel like a real back-and-forth dialogue, not a one-shot Q&A.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/hooks/useQueries.ts",
+          "frontend/src/components/AIGuruChat.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/hooks/useQueries.ts",
+          "frontend/src/components/AIGuruChat.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/AIGuruChat.tsx",
+    "frontend/src/hooks/useQueries.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Warm Hindu-inspired color palette - Light mode */
+        --background: 0.98 0.01 45;  /* Cream background */
+        --foreground: 0.25 0.02 30;  /* Dark brown text */
+        
+        --card: 1 0 0;  /* Pure white cards */
+        --card-foreground: 0.25 0.02 30;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 30;
+        
+        --primary: 0.65 0.15 45;  /* Saffron */
+        --primary-foreground: 1 0 0;
+        
+        --secondary: 0.88 0.05 50;  /* Sandalwood */
+        --secondary-foreground: 0.25 0.02 30;
+        
+        --muted: 0.93 0.02 45;  /* Light cream */
+        --muted-foreground: 0.55 0.03 30;
+        
+        --accent: 0.85 0.08 15;  /* Lotus pink */
+        --accent-foreground: 0.25 0.02 30;
+        
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 1 0 0;
+        
+        --border: 0.88 0.03 45;
+        --input: 0.88 0.03 45;
+        --ring: 0.65 0.15 45;
+        
+        /* Custom colors */
+        --saffron: 0.65 0.15 45;  /* #FF9933 equivalent */
+        --sandalwood: 0.88 0.05 50;  /* #E5C9A1 equivalent */
+        --lotus: 0.85 0.08 15;  /* #F4C2C2 equivalent */
+        --cream: 0.98 0.01 45;  /* #FFF8DC equivalent */
+        
+        --chart-1: 0.65 0.15 45;
+        --chart-2: 0.85 0.08 15;
+        --chart-3: 0.88 0.05 50;
+        --chart-4: 0.75 0.12 35;
+        --chart-5: 0.55 0.10 25;
+    }
+
+    .dark {
+        --background: 0.18 0.02 30;  /* Dark brown */
+        --foreground: 0.95 0.01 45;  /* Light cream text */
+        
+        --card: 0.22 0.02 30;
+        --card-foreground: 0.95 0.01 45;
+        
+        --popover: 0.22 0.02 30;
+        --popover-foreground: 0.95 0.01 45;
+        
+        --primary: 0.70 0.18 45;  /* Brighter saffron for dark mode */
+        --primary-foreground: 0.15 0.02 30;
+        
+        --secondary: 0.35 0.03 40;
+        --secondary-foreground: 0.95 0.01 45;
+        
+        --muted: 0.28 0.02 35;
+        --muted-foreground: 0.65 0.02 40;
+        
+        --accent: 0.45 0.06 15;
+        --accent-foreground: 0.95 0.01 45;
+        
+        --destructive: 0.60 0.25 25;
+        --destructive-foreground: 0.95 0.01 45;
+        
+        --border: 0.30 0.02 35;
+        --input: 0.30 0.02 35;
+        --ring: 0.70 0.18 45;
+        
+        /* Custom colors for dark mode */
+        --saffron: 0.70 0.18 45;
+        --sandalwood: 0.75 0.08 50;
+        --lotus: 0.75 0.10 15;
+        --cream: 0.95 0.01 45;
+        
+        --chart-1: 0.70 0.18 45;
+        --chart-2: 0.75 0.10 15;
+        --chart-3: 0.75 0.08 50;
+        --chart-4: 0.65 0.15 35;
+        --chart-5: 0.55 0.12 25;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Poppins', sans-serif;
+    }
+    
+    .font-display {
+        font-family: 'Noto Serif Devanagari', serif;
+    }
+}
+
+@layer utilities {
+    .text-saffron {
+        color: oklch(var(--saffron));
+    }
+    
+    .text-sandalwood {
+        color: oklch(var(--sandalwood));
+    }
+    
+    .text-lotus {
+        color: oklch(var(--lotus));
+    }
+    
+    .bg-saffron {
+        background-color: oklch(var(--saffron));
+    }
+    
+    .bg-sandalwood {
+        background-color: oklch(var(--sandalwood));
+    }
+    
+    .bg-lotus {
+        background-color: oklch(var(--lotus));
+    }
+    
+    .border-saffron {
+        border-color: oklch(var(--saffron));
+    }
+    
+    .border-sandalwood {
+        border-color: oklch(var(--sandalwood));
+    }
+    
+    .border-lotus {
+        border-color: oklch(var(--lotus));
+    }
+}

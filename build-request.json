@@ -1,0 +1,61 @@
+{
+  "kind": "build_request",
+  "title": "Replace static AI Guru with real conversational AI chat",
+  "projectName": "Brahmacharya Tracker",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Implement a real conversational AI backend for the AI Guru chat feature. Add a stateful chat method to the Motoko actor that accepts a conversation history (array of role+message pairs) and the user's latest message, and returns a contextually relevant AI-generated response. The AI should maintain conversational context across multiple turns within a session, producing responses appropriate to the spiritual/brahmacharya domain.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "make it ACTUAL ai which i can talk to"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The backend exposes a query or update method that accepts conversation history and a new user message and returns a meaningful, contextually aware response",
+        "The response is not a single static string — it varies based on what the user wrote",
+        "Consecutive messages in the same session produce coherent, contextually linked replies"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Update the AIGuruChat frontend component and its associated hook (useSpiritualGuidance in useQueries.ts) to support multi-turn conversation. Maintain a local message history (array of {role, content} objects) in component state. On each user message submission, send the full conversation history to the backend chat method. Render the returned AI response as a new guru message bubble. The conversation should feel like a real back-and-forth dialogue, not a one-shot Q&A.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "make it ACTUAL ai which i can talk to",
+          "it just says one thing"
+        ]
+      },
+      "acceptanceCriteria": [
+        "User can send multiple messages in sequence and receive distinct, contextually aware replies each time",
+        "The chat history is displayed in a scrollable thread showing alternating user and guru bubbles",
+        "The hook sends the accumulated conversation history with each new message to the backend",
+        "Sending a new message does not reset or lose previous messages in the UI"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/hooks/useActor.ts, frontend/src/hooks/useInternetIdentity.ts, frontend/src/main.tsx, or frontend/src/components/ui",
+    "All backend logic must remain in the single-actor Motoko file (backend/main.mo)",
+    "No external AI API calls — responses must be generated within the Motoko actor using on-chain logic and existing spiritual content data"
+  ],
+  "nonGoals": [
+    "Persistent cross-session conversation history stored on-chain per user",
+    "Voice or audio input for the AI Guru chat",
+    "Changes to the Reset dialog or Feeling Urge dialog features",
+    "Integration with external LLM services (OpenAI, Anthropic, etc.)"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
